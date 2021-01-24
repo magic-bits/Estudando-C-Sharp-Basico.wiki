@@ -10,8 +10,11 @@ Atividade 02:
 Insira um código que escreva os tipos de cada uma das expressões abaixo, um em cada linha. 
 
 ● True
+
 ● 3.14
+
 ● "texto"
+
 ● "É tetra " + 1994
 
 Atividade 03:
